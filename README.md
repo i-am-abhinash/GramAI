@@ -1,6 +1,15 @@
+# GramAI
+
+<p align="center">
+  <img src="./docs/readme-hero.svg" width="100%" alt="GramAI — AI-powered rural assistance system" />
+</p>
+
+<p align="center">
+  <a href="#overview">Overview</a> &nbsp;·&nbsp; <a href="#key-features">Key Features</a> &nbsp;·&nbsp; <a href="#application-architecture">Application Architecture</a> &nbsp;·&nbsp; <a href="#technology-stack">Technology Stack</a> &nbsp;·&nbsp; <a href="#project-structure">Project Structure</a> &nbsp;·&nbsp; <a href="#getting-started">Getting Started</a>
+</p>
+
 <div align="center">
 
-# GramAI
 
 ### AI-Powered Rural Assistance System
 
