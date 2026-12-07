@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌾 GramAI
+# GramAI
 
 ### AI-Powered Rural Assistance System
 
@@ -32,7 +32,27 @@ first-time technology users.
 
 ---
 
-## 🌍 Overview
+## Contents
+
+- [Overview](#overview)
+- [The Problem](#the-problem)
+- [Project Vision](#project-vision)
+- [Key Features](#key-features)
+- [Kiosk Experience](#kiosk-experience)
+- [Admin Experience](#admin-experience)
+- [System Concept](#system-concept)
+- [Application Architecture](#application-architecture)
+- [Technology Stack](#technology-stack)
+- [Design System](#design-system)
+- [Project Structure](#project-structure)
+- [Getting Started](#getting-started)
+- [Current Demo Flow](#current-demo-flow)
+- [Current Status](#current-status)
+- [Future Roadmap](#future-roadmap)
+- [Why GramAI?](#why-gramai)
+- [Author](#author)
+
+## Overview
 
 **GramAI** is an AI-powered rural assistance system designed around a simple
 idea:
@@ -50,7 +70,7 @@ interface.
 
 ---
 
-## 🎯 The Problem
+## The Problem
 
 Accessing government information can be difficult when users face:
 
@@ -97,7 +117,7 @@ User
 
 ---
 
-## 💡 Project Vision
+## Project Vision
 
 GramAI is designed around **simplicity, accessibility, and voice-first
 interaction**.
@@ -117,14 +137,14 @@ make the primary interaction as simple as possible.
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 <table>
 <tr>
 
 <td width="50%" valign="top">
 
-### 🎙️ Voice-First Interaction
+### Voice-First Interaction
 
 A large central microphone interaction provides a simple starting point for
 users who may find typing difficult or inconvenient.
@@ -133,7 +153,7 @@ users who may find typing difficult or inconvenient.
 
 <td width="50%" valign="top">
 
-### 🌐 Telugu-Friendly Interface
+### Telugu-Friendly Interface
 
 The interface includes Telugu-friendly labels and visual indicators to support
 more accessible interaction for regional users.
@@ -146,7 +166,7 @@ more accessible interaction for regional users.
 
 <td width="50%" valign="top">
 
-### 👴 Accessibility Focus
+### Accessibility Focus
 
 Designed with:
 
@@ -159,7 +179,7 @@ Designed with:
 
 <td width="50%" valign="top">
 
-### 🏛️ Government Information
+### Government Information
 
 The kiosk interface provides quick-access areas for:
 
@@ -176,7 +196,7 @@ The kiosk interface provides quick-access areas for:
 
 <td width="50%" valign="top">
 
-### 📊 Admin Dashboard
+### Admin Dashboard
 
 Includes an administration interface with:
 
@@ -191,7 +211,7 @@ Includes an administration interface with:
 
 <td width="50%" valign="top">
 
-### 🔄 Guided Interaction Flow
+### Guided Interaction Flow
 
 The kiosk demonstrates a clear progression:
 
@@ -204,7 +224,7 @@ The kiosk demonstrates a clear progression:
 
 ---
 
-## 🎙️ Kiosk Experience
+## Kiosk Experience
 
 The primary user experience is designed to be extremely simple.
 
@@ -255,7 +275,7 @@ The primary user experience is designed to be extremely simple.
 
 ---
 
-## 🧑‍💼 Admin Experience
+## Admin Experience
 
 GramAI also includes an administration interface for managing and reviewing
 the information presented through the kiosk.
@@ -278,7 +298,7 @@ production authentication.
 
 ---
 
-## 🧠 System Concept
+## System Concept
 
 The intended architecture separates the user interface from the future AI and
 data-processing layers.
@@ -333,7 +353,7 @@ data-processing layers.
 
 ---
 
-## 🏗️ Application Architecture
+## Application Architecture
 
 ```text
 +------------------------------------------------------+
@@ -358,7 +378,7 @@ data-processing layers.
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 <table>
 <tr>
@@ -389,7 +409,7 @@ data-processing layers.
 
 ---
 
-## 🎨 Design System
+## Design System
 
 The application's styling is centralized through the project theme system.
 
@@ -407,7 +427,7 @@ single theme definition.
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 gramai/
@@ -452,7 +472,7 @@ interface, and application-level routing.
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -502,7 +522,7 @@ The current project README specifies Python 3.10+ and PyQt6 6.5 or newer.
 
 ---
 
-## 🧪 Current Demo Flow
+## Current Demo Flow
 
 The current prototype demonstrates the following flow:
 
@@ -524,7 +544,7 @@ The current demo timings are implemented in
 
 ---
 
-## 🚧 Current Status
+## Current Status
 
 <div align="center">
 
@@ -566,7 +586,7 @@ direction rather than completed features.
 
 ---
 
-## 🔮 Future Roadmap
+## Future Roadmap
 
 ### Phase 1 — AI Integration
 
@@ -600,7 +620,7 @@ direction rather than completed features.
 
 ---
 
-## 🌱 Why GramAI?
+## Why GramAI?
 
 GramAI explores a simple but important principle:
 
@@ -617,7 +637,7 @@ into a single application concept.
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 <div align="center">
 
@@ -641,7 +661,7 @@ into a single application concept.
 
 <div align="center">
 
-### 🌾 GramAI
+### GramAI
 
 **Making essential information more accessible through simple technology.**
 
